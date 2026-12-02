@@ -97,6 +97,7 @@ Skill libraries built specifically for marketing, sales, and revenue work.
 - [codex-plugin-cc](https://github.com/openai/codex-plugin-cc) - OpenAI's plugin for calling Codex from inside Claude Code, for review or delegation. Notable mostly as evidence that the harnesses are converging. 35,043 stars.
 - [compound-engineering-plugin](https://github.com/EveryInc/compound-engineering-plugin) - Every's plugin built around the idea that each shipped change should make the next one cheaper. The product-pulse and ship-learnings patterns port cleanly to GTM. 26,020 stars.
 - [knowledge-work-plugins](https://github.com/anthropics/knowledge-work-plugins) - Anthropic's open plugins for Claude Cowork and Claude Code. The `marketing` plugin covers campaign plans, SEO audits, and email sequences; the `sales` plugin covers call prep, deal and pipeline review, and forecasting. Also carries partner plugins from Apollo and Common Room. Apache-2.0. 35,401 stars.
+- [Marmalade](https://github.com/AlexjComeau/marmalade) - Claude Code plugin and MCP server that tracks which brands AI answers name and cite for your buyers' questions, then gives your agent a ranked plan and page briefs. Also works in Codex and Cursor, keeps every answer in a SQLite file on your machine, and costs about $5 a month in API calls for 50 questions a week.
 
 ## GTM Tool Directory
 
