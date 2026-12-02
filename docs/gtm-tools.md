@@ -299,7 +299,7 @@ Where an agent keeps what it knows: GTM context layers, memory stores, and the w
 - [Clearskies](https://www.clearskies.cc) - Joins CRM, call, email, and Slack data into one map so revenue agents have context. `MCP` ([MCP docs](https://mcp.clearskies.cc))
 - [ClickHouse](https://clickhouse.com) - Open-source column-based database that answers analytics questions on huge datasets in real time. `MCP` `CLI`
 - [Cognee](https://cognee.ai) - Memory for AI agents that turns your data into a graph they can reason over. `MCP` `CLI`
-- [ColdIQ](https://coldiq.com) - Single data source for agent builders that picks the best of 40+ enrichment vendors per request. `MCP` ([MCP docs](https://coldiq.com/mcp/windsor-mcp))
+- [ColdIQ](https://coldiq.com) - Single data source for agent builders that picks the best of 40+ enrichment vendors per request. `MCP` ([API docs](https://coldiq.com/marketplace/docs))
 - [Databricks](https://databricks.com) - Data lakehouse where teams run pipelines, reporting, and machine learning, with agents on top. `MCP` `CLI` ([MCP docs](https://docs.databricks.com/aws/en/generative-ai/mcp/))
 - [Fivetran](https://fivetran.com) - Ready-made connectors that copy data from hundreds of apps into your warehouse. `MCP`
 - [Fluint](https://www.fluint.io) - Context layer that hands AI sales agents deal data and links their actions to won revenue. `MCP`
