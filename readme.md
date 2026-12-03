@@ -8,6 +8,8 @@ Go-to-market work is mostly reading, writing, and moving structured data between
 
 Entries are alphabetical within each section. Star counts and dates were verified on 2026-11-11.
 
+![awesome-claude-code-for-gtm](.github/social-card.png)
+
 ## Contents
 
 - [How Claude Code Works for GTM](#how-claude-code-works-for-gtm)
