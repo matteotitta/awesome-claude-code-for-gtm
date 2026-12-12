@@ -83,6 +83,7 @@ Skill libraries built specifically for marketing, sales, and revenue work.
 ## Quickstarts
 
 - [claude-code-tips](https://github.com/ykdojo/claude-code-tips) - 40+ tips from basics to advanced, including a custom status line setup. Not a scaffold, but the fastest way to stop making beginner mistakes. 10,331 stars.
+- [Lead Scorer agent skills guide](https://lead-scorer.com/docs/skills) - Shows how to install individual playbooks in Claude Code and use them with the publisher’s MCP server. The worked sequence carries the same account criteria from prospect research into a first-touch draft and a campaign review.
 - [repo-structure-agency](https://github.com/matteotitta/repo-structure-agency) - The same setup for agencies and consultants: one context folder per client, so Claude never mixes one client's positioning into another's work. Ships the 11 context skills and a filled-in example client. Maintained by the author of this list. 1 star.
 - [repo-structure-in-house](https://github.com/matteotitta/repo-structure-in-house) - Free Claude Code workspace for one company's marketing: a `context/` folder every skill reads first, an `outputs/` folder per lane, five context skills and a worked example company. Aimed at marketers who have not run a CLI harness before. Formerly `claude-code-marketing-quickstart`. Maintained by the author of this list. 71 stars.
 
