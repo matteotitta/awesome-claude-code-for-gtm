@@ -122,6 +122,7 @@ Two things worth knowing before you wire anything up. **Most GTM vendors now run
 - [mcp-gsc](https://github.com/AminForou/mcp-gsc) - The de-facto Search Console server, since Google publishes none. 2,174 stars.
 - [modelcontextprotocol/registry](https://github.com/modelcontextprotocol/registry) - The official registry service, and where `modelcontextprotocol/servers` now sends you for third-party servers. 7,460 stars.
 - [modelcontextprotocol/servers](https://github.com/modelcontextprotocol/servers) - The canonical reference servers, maintained by the MCP steering group. Worth knowing it no longer carries a third-party integrations list. 91,918 stars.
+- [ReMynd](https://github.com/move37-com/remynd-mcp) - macOS desktop app that gives your computer local photographic memory for you and your AI agents, including searchable context from focused windows and calls via local audio transcription, stored on your computer by default. Useful for sales and go-to-market workflows.
 - [twenty-crm-mcp-server](https://github.com/mhenry3164/twenty-crm-mcp-server) - MCP server for Twenty, the open-source CRM. The pairing matters: an open CRM plus an open server is the only fully inspectable CRM-agent stack here. 108 stars.
 
 ## GTM Tool Guides
